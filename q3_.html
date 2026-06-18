@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+
+        function sub(o) {
+            var x = document.getElementById('text').value;
+            var y = document.getElementById('text2').value;
+            
+
+            if (o == "-"){
+                var sub = parseInt(x) - parseInt(y);
+                document.getElementById('result').value = sub;
+            
+            }
+            else if (o == "+"){
+                  var sum = parseInt(x) + parseInt(y);
+                document.getElementById('result').value = sum;
+            
+            }
+             else if (o == "*"){
+                  var mul = parseInt(x) * parseInt(y);
+                document.getElementById('result').value = mul;
+            
+            }
+             else if (o == "/"){
+                  var div = parseInt(x) / parseInt(y);
+                document.getElementById('result').value = div;
+           
+            }
+
+
+        }
+
+    </script>
+    <style>
+        .cal {
+            text-align: center;
+            border: 2px solid black;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <u>
+        <center>
+            <h1>calculator</h1>
+        </center>
+    </u>
+    <div class="cal">
+        <input type="text" name="" id="text" placeholder="enter num 1"><br><br>
+       
+        <input type="text" name="" id="text2" placeholder="enter num 2"><br><br>
+
+        <input type="text" name="" id="result" placeholder="result"><br><br>
+
+        <input type="button" value="+" onclick="sub(this.value)">
+         <input type="button" value="-" onclick="sub(this.value)">
+          <input type="button" value="*" onclick="sub(this.value)">
+           <input type="button" value="/" onclick="sub(this.value)">
+       
+    </div>
+</body>
+
+</html>

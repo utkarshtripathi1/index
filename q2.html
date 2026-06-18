@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+           
+          function sub() {
+            var x = document.getElementById('text').value;
+            var y = document.getElementById('text2').value;
+            var sub = parseInt(x)-parseInt(y);
+        
+            document.getElementById('result').value = sub;
+          
+
+
+        }
+          function mul() {
+            var x = document.getElementById('text').value;
+            var y = document.getElementById('text2').value;
+            
+            var mul = parseInt(x)*parseInt(y);
+         
+            document.getElementById('result').value = mul;
+            
+
+
+        }
+          function sum() {
+            var x = document.getElementById('text').value;
+            var y = document.getElementById('text2').value;
+            var sum = parseInt(x)+parseInt(y);
+        
+            document.getElementById('result').value = sum;
+          
+
+
+        }
+          function div() {
+            var x = document.getElementById('text').value;
+            var y = document.getElementById('text2').value;
+           
+            var div = parseInt(x)/parseInt(y);
+            document.getElementById('result').value = div;
+
+
+        }
+
+    </script>
+    <style>
+.cal{
+text-align: center;
+border: 2px solid black;
+
+}
+
+    </style>
+</head>
+
+<body>
+
+ <u><center> <h1>calculator</h1> </center></u>
+<div class="cal">
+    <input type="text" name="" id="text" placeholder="enter num 1" ><br><br>
+    <input type="text" name="" id="text2" placeholder="enter num 2"><br><br>
+    <input type="text" name="" id="result" placeholder="result"><br><br>
+
+    <input type="button" value="add" onclick="sum()">
+    <input type="button" value="sub" onclick="sub()">
+    <input type="button" value="multiply" onclick="mul()">
+    <input type="button" value="divide" onclick="div()">
+    </div>
+</body>
+
+</html>
